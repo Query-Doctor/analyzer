@@ -1,5 +1,14 @@
 # Query Doctor Analyzer
 
+> [!WARNING]
+> **This repository is archived and no longer maintained.** The Query Doctor Collector replaces it.
+>
+> **In CI:** switch from `query-doctor/analyzer` to [`query-doctor/ci@v1`](https://github.com/Query-Doctor/ci). Query Doctor no longer records runs from the old action, and its check can still pass. Setup is in the [CI guide](https://docs.querydoctor.com/guides/ci-integration/).
+>
+> **For a live database:** connect it in [Query Doctor](https://cloud.querydoctor.com) and the Collector runs for you. See [Getting started](https://docs.querydoctor.com/guides/getting-started/).
+>
+> The instructions below are out of date and kept for reference.
+
 PostgreSQL index recommendation tool that analyzes your queries and suggests optimal indexes.
 
 ## Features
