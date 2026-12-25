@@ -1,11 +1,19 @@
 # Query Doctor Analyzer
 
 > [!WARNING]
-> **This repository is archived and no longer maintained.** The Query Doctor Collector replaces it.
+> **This repository is archived and no longer maintained.**
 >
-> **In CI:** switch from `query-doctor/analyzer` to [`query-doctor/ci@v1`](https://github.com/Query-Doctor/ci). Query Doctor no longer records runs from the old action, and its check can still pass. Setup is in the [CI guide](https://docs.querydoctor.com/guides/ci-integration/).
+> **Your coding agent can set up the replacement for you.** Open it in your repository and paste:
 >
-> **For a live database:** connect it in [Query Doctor](https://cloud.querydoctor.com) and the Collector runs for you. See [Getting started](https://docs.querydoctor.com/guides/getting-started/).
+> ```text
+> Remove the query-doctor/analyzer step from this repository's CI if there is one, then set up Query Doctor. Follow https://querydoctor.com/skill.md
+> ```
+>
+> The agent creates the project, writes the CI workflow and connects your database. It asks you to sign in and for the database's connection string.
+>
+> To do it by hand, use [`query-doctor/ci@v1`](https://github.com/Query-Doctor/ci) and follow the [CI guide](https://docs.querydoctor.com/guides/ci-integration/).
+>
+> If your CI still uses `query-doctor/analyzer`, replace it: Query Doctor no longer records its runs, and its check can still pass.
 >
 > The instructions below are out of date and kept for reference.
 
